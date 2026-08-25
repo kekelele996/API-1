@@ -1,0 +1,1 @@
+EvidenceStatus = ["DRAFT","SEALED","VERIFIED","RELEASED","ARCHIVED"]
