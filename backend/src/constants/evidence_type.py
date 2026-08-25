@@ -1,0 +1,1 @@
+EvidenceType = ["WEB_PAGE","EMAIL","CHAT_LOG","CONTRACT","SCREENSHOT","OTHER"]

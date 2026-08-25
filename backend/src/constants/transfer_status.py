@@ -1,0 +1,1 @@
+TransferStatus = ["PENDING","ACCEPTED","REJECTED","CANCELLED"]
