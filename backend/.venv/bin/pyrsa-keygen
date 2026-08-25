@@ -1,0 +1,6 @@
+#!/Users/gaobo/repositories/gitlab/评审项目/project/gdb-0825/后端API-电子证据链保全-代码测试-代码测试-1/Poseidon/backend/.venv/bin/python
+import sys
+from rsa.cli import keygen
+if __name__ == '__main__':
+    sys.argv[0] = sys.argv[0].removesuffix('.exe')
+    sys.exit(keygen())
